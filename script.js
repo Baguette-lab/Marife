@@ -649,7 +649,7 @@ function openModal(
   );
 
   document.body.style.overflow =
-    "hidden";
+    "hidden"
 
   activateFallbacks(
     modalContent
