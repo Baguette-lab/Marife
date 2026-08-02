@@ -6,46 +6,46 @@
 
 const memories = [
   {
-    title: "The First Favorite",
+    title: "Cineplex",
     date: "MEMORY 01",
     image: "assets/photos/photo-01.jpg",
     text:
-      "Write the story of your first favorite memory here."
+      "Hi love. Remember this? This is our first meet up with alley because duhhh, Im a shy type🙈. This is the time that I didn’t expect to fall for you. This is the day that I learned a lot about myself that I thought that it doesn’t exists. I didn’t know that simple glances and light touches would give me those butterflies. The feeling is just so different. Your smell is so calming that it made me weirdly want to be close with you all the time. Isn’t that crazy? Me? Being clingy? That’s CRAZY! Cuz I know to myself that I am not like that? And then suddenly it’s okay?"
   },
   {
-    title: "The Day We Laughed Too Much",
+    title: "Home",
     date: "MEMORY 02",
     image: "assets/photos/photo-02.jpg",
     text:
-      "Use this letter for a funny shared memory that still makes you laugh."
+      "Well this? This day we made everything official. I mean you know how it happened HAHAHAHAHAHA. I don’t regret it tho. I love how you respect me and made me feel that it won’t be just for fun or for a time being. I wouldn’t say that this is where our journey begins because it began way before this day. I am glad that I said yes and I know that you are glad that you asked because if you didn’t, you wouldn’t have this loving, caring, pretty, and pretty psychotic girlfriend. Hehe🥰"
   },
   {
-    title: "A Quiet Kind of Happy",
+    title: "Window",
     date: "MEMORY 03",
     image: "assets/photos/photo-03.jpg",
     text:
-      "Some memories are special because they felt calm and safe."
+      "Well after all those confessions that we made and our relationship became genuine. We started sleeping together all the time like every day, as much as we can. Leaving you early in the morning is so hard because I have to work and all we want is to cuddle all day. We were so used to being together all the time that made us decide to live in together, I mean I want to be with you and you want me to go there with you, so it is decided. Right?."
   },
   {
-    title: "The Unexpected Adventure",
+    title: "Lots of pictures",
     date: "MEMORY 04",
     image: "assets/photos/photo-04.jpg",
     text:
-      "Write about a spontaneous trip, random plan, or wrong turn."
+      "When we started dating, we always go out to eat, walk, shop, watch movie, etc. That drained our savings, but we didn’t stop dating, we always made ways to spend time together. We would make our own food and go eat at the park or we would go see the lake. Remember my 19th birthday? At first I didnt appreciate it that much because I felt like “oh does my birthday really matter to you?” just because I didn’t get a lot from you like you know… surprises… But little did I know that you spent all your money in your bank just to buy me those stuffs. I appreciate it now, I appreciate you giving me all the things that I want like no hesitance, even though you don’t even get it for yourself. I love you not because of your money and things that you give, but I love you because you always give me all the things I like just to make me happy. Thats what I call effort, and I love it."
   },
   {
-    title: "When You Were There",
+    title: "Luna",
     date: "MEMORY 05",
     image: "assets/photos/photo-05.jpg",
     text:
-      "Use this for a moment when their presence mattered more than they realized."
+      "Remember the time that we went to a pet store? You badly want to get a cat. That cat that we are looking at wasn’t even Luna, it was Candy… and we found out that she is already getting adopted, so we looked and looked and looked and we found Luna. We both fell inlove with her, thats when we knew that we have to get her. She made us more bonded, she made us a family.. My little family."
   },
   {
-    title: "To Be Continued",
+    title: "Travel",
     date: "MEMORY 06",
     image: "assets/photos/photo-06.jpg",
     text:
-      "Save this final letter for a future memory or promise."
+      "We stared travelling together… I feel like that this made us know each other more. It showed me your character and personality and for sure that mine showed too. I just hope that next time we travel together, we wont fight again HAHAHAHAHA. I just remember that we started small, like kinda near but far. We went to Niagara falls, then we went to Calgary, then Mexico, then Dominican Republic, then Mexico again. Help me to get my citizenship and we will travel more soon!! We will live our life well and full of memories, thats what I promise you.",
   }
 ];
 
@@ -220,6 +220,42 @@ const songs = [
     artist: "Chris Brown",
     cover: "assets/covers/cover-19.jpg",
     src: "assets/music/with-you.mp3"
+  },
+  {
+    title: "Mahal Kape Tayo",
+    artist: "Ej Clarks",
+    cover: "assets/covers/cover-20.jpg",
+    src: "assets/music/mahal-kape-tayo.mp3"
+  },
+  {
+    title: "You Belong with me",
+    artist: "Taylor Swift",
+    cover: "assets/covers/cover-21.jpg",
+    src: "assets/music/you-belong-with-me.mp3"
+  },
+  {
+    title: "Leonora",
+    artist: "Chris Brown",
+    cover: "assets/covers/cover-22.jpg",
+    src: "assets/music/leonora.mp3"
+  },
+  {
+    title: "Oui",
+    artist: "Jeremih",
+    cover: "assets/covers/cover-23.jpg",
+    src: "assets/music/oui.mp3"
+  },
+  {
+    title: "Very Special Love",
+    artist: "Sarah Geronimo",
+    cover: "assets/covers/cover-24.jpg",
+    src: "assets/music/very-special-love.mp3"
+  },
+  {
+    title: "Every Woman in the World",
+    artist: "Air Supply",
+    cover: "assets/covers/cover-25.jpg",
+    src: "assets/music/every-woman-in-the-world.mp3"
   }
 ];
 

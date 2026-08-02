@@ -782,6 +782,569 @@ video {
   transform: translateY(-2px);
 }
 
+/* Small keepsakes placed in the unused scrapbook gaps. */
+.scrap-decor {
+  position: absolute;
+  z-index: 2;
+
+  pointer-events: none;
+  user-select: none;
+
+  filter:
+    drop-shadow(
+      0 7px 7px
+      rgba(71, 42, 25, 0.14)
+    );
+}
+
+.scrap-decor svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scrap-floral-defs {
+  position: absolute;
+
+  width: 0;
+  height: 0;
+
+  overflow: hidden;
+}
+
+.floral-sprig {
+  transform-origin:
+    50%
+    100%;
+
+  opacity: 0.94;
+}
+
+.flower-behind {
+  z-index: 2;
+}
+
+.flower-over {
+  z-index: 4;
+}
+
+.flower-left-top {
+  z-index: 4;
+  top: 100px;
+  left: 290px;
+
+  width: 70px;
+
+  transform: rotate(-25deg);
+}
+
+.flower-left-side {
+  top: 220px;
+  left: 170px;
+
+  width: 80px;
+
+  transform: rotate(30deg);
+}
+
+.flower-left-note {
+  z-index: 4;
+  bottom: 150px;
+  left: 200px;
+
+  width: 74px;
+
+  transform: rotate(9deg);
+}
+
+.flower-left-middle {
+  top: 349px;
+  left: 18px;
+
+  width: 100px;
+
+  transform: rotate(8deg);
+}
+
+.flower-right-top {
+  top: 20px;
+  right: 100px;
+
+  width: 90px;
+
+  transform: rotate(-25deg);
+}
+
+.flower-right-circle {
+  top: 250px;
+  right: 150px;
+
+  width: 84px;
+
+  transform: rotate(-30deg);
+}
+
+.flower-right-photo {
+  top: 267px;
+  left: 150px;
+
+  width: 78px;
+
+  transform: rotate(30deg);
+}
+
+.flower-right-bottom {
+  right: 100px;
+  bottom: 53px;
+
+  width: 88px;
+
+  transform: rotate(-10deg);
+}
+
+.flower-right-mini {
+  top: 101px;
+  left: 249px;
+
+  width: 53px;
+
+  transform: rotate(35deg);
+}
+
+.decor-dried-flowers {
+  right: 148px;
+  bottom: 12px;
+
+  width: 118px;
+
+  transform: rotate(5deg);
+  transform-origin: 50% 100%;
+}
+
+.decor-dried-flowers .decor-tape {
+  position: absolute;
+  z-index: 2;
+
+  top: 4px;
+  left: 50%;
+
+  width: 58px;
+  height: 17px;
+
+  border:
+    1px solid
+    rgba(116, 84, 49, 0.08);
+
+  background:
+    rgba(244, 222, 171, 0.78);
+
+  box-shadow:
+    0 2px 5px
+    rgba(60, 37, 23, 0.09);
+
+  transform:
+    translateX(-50%)
+    rotate(-7deg);
+}
+
+.decor-label {
+  position: absolute;
+
+  right: -37px;
+  bottom: 0;
+
+  width: 132px;
+  padding:
+    5px
+    8px;
+
+  border:
+    1px solid
+    rgba(104, 72, 47, 0.13);
+
+  color: #74594a;
+  background:
+    rgba(255, 249, 232, 0.92);
+
+  box-shadow:
+    0 4px 9px
+    rgba(61, 38, 24, 0.1);
+
+  text-align: center;
+
+  font:
+    700 9px/1.15
+    "Comic Sans MS",
+    "Segoe Print",
+    cursive;
+
+  transform: rotate(-5deg);
+}
+
+.decor-glasses {
+  z-index: 4;
+
+  top: 150px;
+  left: 267px;
+
+  width: 132px;
+
+  transform: rotate(-10deg);
+}
+
+.decor-airplane {
+  z-index: 5;
+
+  top: 200px;
+  left: 376px;
+
+  width: 150px;
+
+  transform: rotate(-7deg);
+}
+
+.decor-airplane svg {
+  overflow: visible;
+}
+
+.flight-trail {
+  fill: none;
+  stroke: #9a7461;
+  stroke-dasharray: 6 7;
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.flight-heart {
+  fill: #9a5263;
+}
+
+.plane-sticker-edge {
+  fill: none;
+  stroke: rgba(255, 252, 241, 0.96);
+  stroke-linejoin: round;
+  stroke-width: 13;
+}
+
+.plane-body {
+  fill: #f5e5c9;
+  stroke: #7c3548;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.plane-window {
+  fill: none;
+  stroke: #7c3548;
+  stroke-linecap: round;
+  stroke-width: 4;
+}
+
+.airplane-caption {
+  position: absolute;
+
+  right: 3px;
+  bottom: -4px;
+
+  padding:
+    5px
+    8px;
+
+  border:
+    1px solid
+    rgba(116, 28, 50, 0.13);
+
+  color: #7c3548;
+  background:
+    rgba(255, 249, 233, 0.94);
+
+  box-shadow:
+    0 4px 9px
+    rgba(61, 38, 24, 0.1);
+
+  white-space: nowrap;
+
+  font:
+    700 8px/1
+    "Comic Sans MS",
+    "Segoe Print",
+    cursive;
+
+  transform: rotate(4deg);
+}
+
+.decor-calendar {
+  z-index: 5;
+
+  top: 480px;
+  right: 5px;
+
+  width: 124px;
+  padding:
+    15px
+    10px
+    10px;
+
+  border:
+    5px solid
+    rgba(255, 253, 244, 0.96);
+  border-radius: 5px;
+
+  color: #61483b;
+  background: #fff9e9;
+
+  box-shadow:
+    0 8px 15px
+    rgba(63, 38, 24, 0.17);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  transform: rotate(6deg);
+}
+
+.calendar-tape {
+  position: absolute;
+
+  top: -13px;
+  left: 50%;
+
+  width: 62px;
+  height: 18px;
+
+  border:
+    1px solid
+    rgba(116, 84, 49, 0.08);
+
+  background:
+    rgba(239, 216, 167, 0.82);
+
+  transform:
+    translateX(-50%)
+    rotate(-5deg);
+}
+
+.calendar-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+
+  margin:
+    0
+    1px
+    7px;
+  padding-bottom: 5px;
+
+  border-bottom:
+    2px solid
+    rgba(116, 28, 50, 0.28);
+
+  color: var(--maroon);
+}
+
+.calendar-heading strong {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.calendar-heading small {
+  font-size: 7px;
+  font-weight: 800;
+}
+
+.calendar-weekdays,
+.calendar-days {
+  display: grid;
+  grid-template-columns:
+    repeat(
+      7,
+      1fr
+    );
+
+  text-align: center;
+}
+
+.calendar-weekdays {
+  margin-bottom: 3px;
+
+  color: #9a7461;
+
+  font-size: 6px;
+  font-weight: 900;
+}
+
+.calendar-days {
+  row-gap: 2px;
+
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.calendar-days span {
+  position: relative;
+
+  height: 11px;
+
+  display: grid;
+  place-items: center;
+}
+
+.calendar-special {
+  z-index: 1;
+
+  color: white;
+  font-weight: 900;
+}
+
+.calendar-special::before {
+  position: absolute;
+  z-index: -1;
+
+  top: 50%;
+  left: 50%;
+
+  width: 17px;
+  height: 17px;
+
+  border:
+    2px solid
+    #7b1f37;
+  border-radius: 50%;
+
+  background:
+    rgba(116, 28, 50, 0.86);
+
+  content: "";
+
+  transform:
+    translate(
+      -50%,
+      -50%
+    )
+    rotate(-13deg);
+}
+
+.calendar-note {
+  display: block;
+
+  margin-top: 7px;
+
+  color: var(--maroon);
+  text-align: right;
+
+  font:
+    700 8px/1
+    "Comic Sans MS",
+    "Segoe Print",
+    cursive;
+}
+
+.decor-coffee {
+  z-index: 4;
+
+  top: 450px;
+  left: 100px;
+
+  width: 80px;
+  padding:
+    25px
+    10px
+    6px;
+
+  border:
+    2px solid
+    rgba(255, 255, 255, 0.88);
+  border-radius: 46% 54% 50% 44%;
+
+  background:
+    rgba(255, 250, 237, 0.76);
+
+  transform: rotate(8deg);
+}
+
+.coffee-caption {
+  position: absolute;
+
+  top: 7px;
+  right: 4px;
+  left: 4px;
+
+  color: #79513c;
+  text-align: center;
+
+  font:
+    700 9px/1
+    "Comic Sans MS",
+    "Segoe Print",
+    cursive;
+}
+
+.decor-llama {
+  bottom: 24px;
+  left: 35px;
+
+  width: 112px;
+
+  transform: rotate(-4deg);
+}
+
+.decor-llama::before {
+  position: absolute;
+  z-index: -1;
+
+  inset: 19px 2px 17px;
+
+  border:
+    4px solid
+    rgba(255, 253, 245, 0.9);
+  border-radius:
+    48%
+    52%
+    46%
+    54%;
+
+  background:
+    rgba(255, 253, 245, 0.72);
+
+  content: "";
+}
+
+.llama-tag {
+  display: block;
+
+  width: 105px;
+  margin:
+    -11px
+    0
+    0
+    22px;
+  padding:
+    6px
+    8px;
+
+  border:
+    1px solid
+    rgba(116, 28, 50, 0.15);
+
+  color: var(--maroon);
+  background: #fff8e8;
+
+  box-shadow:
+    0 4px 9px
+    rgba(61, 38, 24, 0.1);
+
+  text-align: center;
+
+  font:
+    700 9px/1
+    "Comic Sans MS",
+    "Segoe Print",
+    cursive;
+
+  transform: rotate(4deg);
+}
+
 /* =============================================
    MEMORIES
 ============================================= */
@@ -3476,6 +4039,53 @@ video {
     font-size: 11px;
   }
 
+  .decor-dried-flowers {
+    right: 1px;
+    bottom: 23px;
+
+    width: 93px;
+  }
+
+  .flower-left-top {
+    top: 5px;
+    left: 41%;
+
+    width: 70px;
+  }
+
+  .flower-left-side {
+    top: 268px;
+    left: -9px;
+
+    width: 61px;
+  }
+
+  .flower-left-note {
+    bottom: -7px;
+    left: -8px;
+
+    width: 60px;
+  }
+
+  .flower-left-middle {
+    top: 374px;
+    left: 57%;
+
+    width: 57px;
+  }
+
+  .decor-label {
+    right: -1px;
+    bottom: 2px;
+
+    width: 100px;
+    padding:
+      4px
+      5px;
+
+    font-size: 7px;
+  }
+
   .photo-d {
     top: 34px;
     left: 18px;
@@ -3514,6 +4124,134 @@ video {
 
     width: 40%;
     height: 147px;
+  }
+
+  .flower-right-top {
+    top: -5px;
+    right: 47px;
+
+    width: 70px;
+  }
+
+  .flower-right-circle {
+    top: 188px;
+    left: -11px;
+
+    width: 63px;
+  }
+
+  .flower-right-photo {
+    top: 260px;
+    right: -10px;
+
+    width: 59px;
+  }
+
+  .flower-right-bottom {
+    right: 82px;
+    bottom: 61px;
+
+    width: 64px;
+  }
+
+  .flower-right-mini {
+    top: 122px;
+    right: 102px;
+    left: auto;
+
+    width: 40px;
+  }
+
+  .decor-glasses {
+    top: 150px;
+    right: 3px;
+    left: auto;
+
+    width: 98px;
+  }
+
+  .decor-airplane {
+    top: 184px;
+    left: 34%;
+
+    width: 122px;
+  }
+
+  .airplane-caption {
+    right: -5px;
+    bottom: -5px;
+
+    padding:
+      4px
+      6px;
+
+    font-size: 6px;
+  }
+
+  .decor-calendar {
+    top: 470px;
+    right: -8px;
+
+    width: 96px;
+    padding:
+      13px
+      7px
+      8px;
+  }
+
+  .calendar-heading {
+    margin-bottom: 5px;
+  }
+
+  .calendar-heading strong {
+    font-size: 9px;
+  }
+
+  .calendar-days {
+    font-size: 6px;
+  }
+
+  .calendar-note {
+    margin-top: 6px;
+    font-size: 6px;
+  }
+
+  .decor-coffee {
+    top: 371px;
+    right: 14px;
+    left: auto;
+
+    width: 82px;
+    padding:
+      20px
+      7px
+      4px;
+  }
+
+  .coffee-caption {
+    top: 5px;
+    font-size: 7px;
+  }
+
+  .decor-llama {
+    bottom: 21px;
+    left: 13px;
+
+    width: 84px;
+  }
+
+  .llama-tag {
+    width: 83px;
+    margin:
+      -8px
+      0
+      0
+      11px;
+    padding:
+      5px
+      4px;
+
+    font-size: 7px;
   }
 
   .book-next {
