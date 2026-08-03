@@ -443,7 +443,7 @@ const ourflixTitles = [
     type: "series",
     title: "Unfiltered Us",
     subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-07.jpg",
+    image: "assets/thumbnails/thumb-08.jpg",
     video: "assets/video/clip-08.mp4",
     year: "2026",
     rating: "ALL AGES",
@@ -458,23 +458,137 @@ const ourflixTitles = [
       "Inside jokes, strange faces, random habits, and everything posed photos never capture."
   },
   {
-    id: "still-choosing-you",
-    type: "movie",
-    title: "Still Choosing You",
-    subtitle: "Romance • 2h 03m",
-    image: "assets/thumbnails/thumb-08.jpg",
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-09.jpg",
     video: "assets/video/clip-09.mp4",
     year: "2026",
     rating: "ALL AGES",
-    length: "2h 03m",
-    match: "98% Match",
+    length: "4 Seasons",
+    match: "94% Match",
     tags: [
-      "Romance",
-      "Emotional",
-      "Ongoing"
+      "Reality",
+      "Funny",
+      "No Script"
     ],
     summary:
-      "A story without a finale announced."
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-10.jpg",
+    video: "assets/video/clip-10.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-11.jpg",
+    video: "assets/video/clip-11.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-12.jpg",
+    video: "assets/video/clip-12.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-13.jpg",
+    video: "assets/video/clip-13.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-14.jpg",
+    video: "assets/video/clip-14.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+  },
+  {
+    id: "unfiltered-us",
+    type: "series",
+    title: "Unfiltered Us",
+    subtitle: "Reality • 4 Seasons",
+    image: "assets/thumbnails/thumb-15.jpg",
+    video: "assets/video/clip-15.mp4",
+    year: "2026",
+    rating: "ALL AGES",
+    length: "4 Seasons",
+    match: "94% Match",
+    tags: [
+      "Reality",
+      "Funny",
+      "No Script"
+    ],
+    summary:
+      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
   }
 ];
 
