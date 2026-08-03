@@ -576,7 +576,7 @@ video {
 }
 
 .photo-c {
-  top: 256px;
+  top: 390px;
   right: 60px;
 
   width: 176px;
@@ -839,12 +839,12 @@ video {
 }
 
 .flower-left-side {
-  top: 220px;
-  left: 170px;
+  top: 360px;
+  left: 130px;
 
   width: 80px;
 
-  transform: rotate(30deg);
+  transform: rotate(5deg);
 }
 
 .flower-left-note {
@@ -912,39 +912,13 @@ video {
 }
 
 .decor-dried-flowers {
-  right: 148px;
-  bottom: 12px;
+  right: 90px;
+  bottom: 250px;
 
-  width: 118px;
+  width: 100px;
 
-  transform: rotate(5deg);
+  transform: rotate(-5deg);
   transform-origin: 50% 100%;
-}
-
-.decor-dried-flowers .decor-tape {
-  position: absolute;
-  z-index: 2;
-
-  top: 4px;
-  left: 50%;
-
-  width: 58px;
-  height: 17px;
-
-  border:
-    1px solid
-    rgba(116, 84, 49, 0.08);
-
-  background:
-    rgba(244, 222, 171, 0.78);
-
-  box-shadow:
-    0 2px 5px
-    rgba(60, 37, 23, 0.09);
-
-  transform:
-    translateX(-50%)
-    rotate(-7deg);
 }
 
 .decor-label {
@@ -984,12 +958,12 @@ video {
 .decor-glasses {
   z-index: 4;
 
-  top: 150px;
-  left: 267px;
+  bottom: 180px;
+  left: 40px;
 
   width: 132px;
 
-  transform: rotate(-10deg);
+  transform: rotate(10deg);
 }
 
 .decor-airplane {
@@ -1243,8 +1217,8 @@ video {
 .decor-coffee {
   z-index: 4;
 
-  top: 450px;
-  left: 100px;
+  top: 300px;
+  left: 250px;
 
   width: 80px;
   padding:
@@ -1281,12 +1255,10 @@ video {
 }
 
 .decor-llama {
-  bottom: 24px;
-  left: 35px;
+  bottom: 30px;
+  left: 65px;
 
   width: 112px;
-
-  transform: rotate(-4deg);
 }
 
 .decor-llama::before {
