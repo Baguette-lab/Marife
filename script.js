@@ -306,34 +306,34 @@ const flowerMessages = [
 
 const ourflixTitles = [
   {
-    id: "day-we-met",
+    id: "1st Anniversary",
     type: "series",
-    title: "The Day We Met",
-    subtitle: "Romance • 1 Season",
-    image: "assets/thumbnails/thumb-01.jpg",
+    title: "Our 1st Anniversary",
+    subtitle: " The chapter where it all became unforgettable video: clip 1",
+    image: "assets/thumbnails/Anniversary.jpg",
     video: "assets/video/clip-01.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
     length: "1 Season",
-    match: "98% Match",
+    match: "99% Match",
     tags: [
       "Romance",
       "Soft",
       "Heartwarming"
     ],
     summary:
-      "The opening chapter where two ordinary timelines finally crossed and something important quietly began."
+      "Our first anniversary. A quiet surprise that became one of the moments we’d always come back to. Looking at it now, it wasn’t just the beginning of another year together; it was the start of a story that keeps getting better with every chapter."
   },
   {
-    id: "comfort-person",
+    id: "Laughing Filter",
     type: "series",
-    title: "Comfort Person",
-    subtitle: "Feel-good • 2 Seasons",
-    image: "assets/thumbnails/thumb-02.jpg",
+    title: "The Laugh Filter",
+    subtitle: "When we couldn’t stop laughing.",
+    image: "assets/thumbnails/Funny filters.jpg",
     video: "assets/video/clip-02.mp4",
-    year: "2026",
+    year: "2025",
     rating: "ALL AGES",
-    length: "2 Seasons",
+    length: "0:22",
     match: "97% Match",
     tags: [
       "Comfort",
@@ -341,18 +341,18 @@ const ourflixTitles = [
       "Cozy"
     ],
     summary:
-      "A soft story about having one person who makes the world feel less loud."
+      "Two people accidentally discover that the best memories aren’t the planned ones—they’re the ones where they’re laughing so hard they can’t breathe. A reminder that happiness has always looked like this.."
   },
   {
-    id: "favorite-chaos",
+    id: "Quiet Day at Centre Island",
     type: "series",
-    title: "Our Favorite Chaos",
-    subtitle: "Comedy • 3 Seasons",
-    image: "assets/thumbnails/thumb-03.jpg",
+    title: "A Quiet Day at Centre Island",
+    subtitle: "Sometimes the best dates are the simplest.",
+    image: "assets/thumbnails/Park_with_the_birds.jpg",
     video: "assets/video/clip-03.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
-    length: "3 Seasons",
+    length: "1:04",
     match: "99% Match",
     tags: [
       "Comedy",
@@ -360,37 +360,37 @@ const ourflixTitles = [
       "Heartwarming"
     ],
     summary:
-      "Unplanned moments, terrible jokes, and the kind of laughter that becomes part of the relationship."
+      "No plans. No rush. Just two people wandering through Centre Island, listening to birds, watching ducks drift across the water, and enjoying each other’s company. Proof that home isn’t always a place—sometimes it’s a person beside you"
   },
   {
-    id: "late-night-talks",
+    id: "Crossing",
     type: "series",
-    title: "Late Night Talks",
-    subtitle: "Drama • Limited Series",
-    image: "assets/thumbnails/thumb-04.jpg",
+    title: "Crossing",
+    subtitle: "Every great love story has a first frame.",
+    image: "assets/thumbnails/Scooters.jpg",
     video: "assets/video/clip-04.mp4",
     year: "2026",
     rating: "ALL AGES",
     length: "Limited Series",
     match: "96% Match",
     tags: [
-      "Drama",
-      "Conversation",
-      "Emotional"
+      "Meet Cute",
+      "Romance",
+      "Slow Motion"
     ],
     summary:
-      "Conversations that begin with one random thought and continue until the sun rises."
+      "Two strangers. Two scooters. One perfectly timed crossing. In another universe, it was just a ride. In ours, it looked like fate pressed play"
   },
   {
-    id: "tiny-walks",
-    type: "movie",
-    title: "Tiny Walks",
-    subtitle: "Slice of Life • 1h 42m",
-    image: "assets/thumbnails/thumb-05.jpg",
+    id: "Me & You",
+    type: "series",
+    title: "Me & You",
+    subtitle: "A day we'll never outgrow.",
+    image: "assets/thumbnails/Swimming_pool.jpg",
     video: "assets/video/clip-05.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
-    length: "1h 42m",
+    length: "0:33",
     match: "95% Match",
     tags: [
       "Cozy",
@@ -398,18 +398,18 @@ const ourflixTitles = [
       "Quiet"
     ],
     summary:
-      "The quietest scenes are sometimes the ones you remember the most."
+      "Just floating through the day together, sharing laughs, little conversations, and peaceful moments. Nothing extraordinary happened—but somehow, it became one of our favorite memories."
   },
   {
-    id: "you-make-it-better",
-    type: "movie",
-    title: "You Make It Better",
+    id: "Our Little Escape",
+    type: "series",
+    title: "Our Little Escape",
     subtitle: "Romance • 1h 55m",
-    image: "assets/thumbnails/thumb-06.jpg",
+    image: "assets/thumbnails/Canon cam.jpg",
     video: "assets/video/clip-06.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
-    length: "1h 55m",
+    length: "0:16",
     match: "99% Match",
     tags: [
       "Romance",
@@ -417,151 +417,151 @@ const ourflixTitles = [
       "Top Pick"
     ],
     summary:
-      "Ordinary days begin to feel different when the right person is part of them."
+      "While the world moved above us, we stayed right where we were—sharing a meal, watching planes fly by, listening to nature, and enjoying the comfort of each other’s presence. No big plans, just a beautiful reminder that ordinary days can become unforgettable"
   },
   {
-    id: "unfiltered-us",
+    id: "Player Two",
     type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-07.jpg",
+    title: "Player Two",
+    subtitle: "Everything’s more fun together.",
+    image: "assets/thumbnails/Arcade.jpg",
     video: "assets/video/clip-07.mp4",
-    year: "2026",
+    year: "2023",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "0:20",
     match: "94% Match",
     tags: [
       "Reality",
-      "Funny",
-      "No Script"
+      "Date Night ",
+      "Teamwork"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Turns out, the best prize wasn’t winning the games; it was spending the day laughing, cheering each other on, and making every moment feel like a victory. Every game was better with my favorite Player Two."
   },
   {
-    id: "unfiltered-us",
+    id: "Self-Care, Together",
     type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-08.jpg",
+    title: "Self-Care, Together",
+    subtitle: "Love is in the little routines.",
+    image: "assets/thumbnails/Clip 8.jpg",
     video: "assets/video/clip-08.mp4",
-    year: "2026",
-    rating: "ALL AGES",
-    length: "4 Seasons",
+    year: "2023",
+    rating: "SPG",
+    length: "0:21",
     match: "94% Match",
     tags: [
       "Reality",
-      "Funny",
-      "No Script"
+      "Kisses",
+      "Hugs"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Face masks, gentle laughs, kisses, warm hugs, and taking care of each other—proof that even the simplest routines become special when we do them together. Home has always felt a little more like you."
   },
   {
-    id: "unfiltered-us",
+    id: "Little Surprises, Big Love",
     type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-09.jpg",
+    title: "Little Surprises, Big Love",
+    subtitle: " It’s always the thought that counts.",
+    image: "assets/thumbnails/Clip 9.jpg",
     video: "assets/video/clip-09.mp4",
     year: "2026",
-    rating: "ALL AGES",
-    length: "4 Seasons",
+    rating: "SPG",
+    length: "0:12",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Gifts",
+      "Appreciation",
+      "Love"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Not because of how big the surprises were, but because of the love behind them. Every little gift, every thoughtful gesture, and every smile reminded us that the best way to say “I love you” is simply by showing up for each other."
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-10.jpg",
+    id: "The Story So Far",
+    type: "movies",
+    title: "The Story So Far",
+    subtitle: "And this is only the beginning",
+    image: "assets/thumbnails/Hdv camera.jpg",
     video: "assets/video/clip-10.mp4",
-    year: "2026",
+    year: "2023- 2026",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "1:04",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Forever",
+      "Memories",
+      "Growth"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Three years. Hundreds of memories. Countless smiles. Through every adventure, quiet night, silly moment, and simple day together, we built a story that belongs only to us. Looking back at every clip, one thing is clear—my favorite moments have always been the ones with you"
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-11.jpg",
+    id: "Meet Luna",
+    type: "movies",
+    title: "Meet Luna",
+    subtitle: "The smallest paws left the biggest mark.",
+    image: "assets/thumbnails/Luna.jpg",
     video: "assets/video/clip-11.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "1:00",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Family",
+      "Forever Home",
+      "Memories"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Some stories are written with words. Ours was written with tiny paws, soft purrs, and endless love. The day Luna came home wasn’t just an adoption—it was the day our family grew."
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-12.jpg",
+    id: "Lost in Mexico, Found in Memories",
+    type: "movies",
+    title: "Lost in Mexico, Found in Memories",
+    subtitle: "New places, new adventures, same favorite person",
+    image: "assets/thumbnails/Mexico travel.jpg",
     video: "assets/video/clip-12.mp4",
-    year: "2026",
+    year: "2025",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "1:00",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Travel",
+      "Exploration",
+      "Adventure"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "A new country, a new island, and another adventure to add to our story. From riding ATVs through Isla Mujeres, exploring local streets, discovering hidden spots, and experiencing the beauty beyond the usual tourist paths—we made every moment count. Another chapter filled with laughter, curiosity, and memories created together."
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-13.jpg",
+    id: "Chasing Adventure Through the Storm",
+    type: "movies",
+    title: "Chasing Adventure Through the Storm",
+    subtitle: "The rain was part of the story.",
+    image: "assets/thumbnails/Punta cana travel.jpg",
     video: "assets/video/clip-13.mp4",
     year: "2026",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "0:42",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Adventure",
+      "ATV",
+      "Travel"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "A rainy vacation? We made it an adventure. Covered in mud, chasing new experiences, and laughing along the way—our ATV ride became one of those unforgettable moments that reminded us the best trips aren’t about perfect weather, they’re about the person beside you."
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-14.jpg",
+    id: "Our Winter Chapter",
+    type: "movies",
+    title: "Our Winter Chapter",
+    subtitle: "A season made sweeter with you.",
+    image: "assets/thumbnails/Everywoman in the world.jpg",
     video: "assets/video/clip-14.mp4",
-    year: "2026",
+    year: "2024-2025",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "0:34",
     match: "94% Match",
     tags: [
       "Reality",
@@ -569,26 +569,26 @@ const ourflixTitles = [
       "No Script"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "In the middle of the cold nights and Christmas lights, we found warmth in each other. Little dates, endless hugs, and cups of hot chocolate became the moments we wanted to remember forever. A simple season, made unforgettable by the person beside us."
   },
   {
-    id: "unfiltered-us",
-    type: "series",
-    title: "Unfiltered Us",
-    subtitle: "Reality • 4 Seasons",
-    image: "assets/thumbnails/thumb-15.jpg",
+    id: "Our First Adventure",
+    type: "movies",
+    title: "Our First Adventure",
+    subtitle: "The beginning of our journey together.",
+    image: "assets/thumbnails/Calgary Travel.jpg",
     video: "assets/video/clip-15.mp4",
-    year: "2026",
+    year: "2024",
     rating: "ALL AGES",
-    length: "4 Seasons",
+    length: "1:01",
     match: "94% Match",
     tags: [
-      "Reality",
-      "Funny",
-      "No Script"
+      "Lakes",
+      "First Trip",
+      "Adventure"
     ],
     summary:
-      "Inside jokes, strange faces, random habits, and everything posed photos never capture."
+      "Our first trip together—a new place, breathtaking views, and countless moments to remember. From exploring the beautiful lakes of Calgary to simply enjoying the journey side by side, this was the beginning of many adventures waiting for us."
   }
 ];
 
